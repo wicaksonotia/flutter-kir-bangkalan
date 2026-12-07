@@ -1,7 +1,7 @@
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class CarouselImage extends StatelessWidget {
   const CarouselImage({

@@ -1,9 +1,9 @@
 import 'package:flutter/foundation.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/models/persyaratan_model.dart';
-import 'package:jombang/models/persyaratan_detail_model.dart';
-import 'package:jombang/networks/api_request.dart';
+import 'package:bangkalan/models/persyaratan_model.dart';
+import 'package:bangkalan/models/persyaratan_detail_model.dart';
+import 'package:bangkalan/networks/api_request.dart';
 
 class PersyaratanController extends GetxController {
   final jenisUjiItem = <PersyaratanModel>[].obs;

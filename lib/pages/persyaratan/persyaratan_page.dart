@@ -2,14 +2,14 @@ import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/persyaratan_controller.dart';
-import 'package:jombang/pages/app_navigation_getmaterial.dart';
-import 'package:jombang/pages/persyaratan/widgets/jenis_uji_card.dart';
-import 'package:jombang/pages/persyaratan/widgets/persyaratan_empty_state.dart';
-import 'package:jombang/pages/persyaratan/widgets/persyaratan_section_heading.dart';
-import 'package:jombang/pages/persyaratan/widgets/persyaratan_shimmer.dart';
-import 'package:jombang/utils/colors.dart';
-import 'package:jombang/utils/containers/app_bar_header.dart';
+import 'package:bangkalan/controllers/persyaratan_controller.dart';
+import 'package:bangkalan/pages/app_navigation_getmaterial.dart';
+import 'package:bangkalan/pages/persyaratan/widgets/jenis_uji_card.dart';
+import 'package:bangkalan/pages/persyaratan/widgets/persyaratan_empty_state.dart';
+import 'package:bangkalan/pages/persyaratan/widgets/persyaratan_section_heading.dart';
+import 'package:bangkalan/pages/persyaratan/widgets/persyaratan_shimmer.dart';
+import 'package:bangkalan/utils/colors.dart';
+import 'package:bangkalan/utils/containers/app_bar_header.dart';
 
 class PersyaratanPage extends StatefulWidget {
   const PersyaratanPage({super.key});

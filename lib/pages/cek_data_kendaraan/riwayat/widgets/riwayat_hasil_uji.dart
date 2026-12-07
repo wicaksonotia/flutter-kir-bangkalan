@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:jombang/controllers/detail_riwayat_controller.dart';
-import 'package:jombang/models/riwayat_detail_model.dart';
+import 'package:bangkalan/controllers/detail_riwayat_controller.dart';
+import 'package:bangkalan/models/riwayat_detail_model.dart';
 
 import 'riwayat_section_card.dart';
 import 'riwayat_status_uji.dart';

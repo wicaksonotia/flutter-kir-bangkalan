@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class HomeSectionHeader extends StatelessWidget {
   const HomeSectionHeader({

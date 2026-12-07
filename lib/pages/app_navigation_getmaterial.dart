@@ -1,19 +1,19 @@
 import 'package:get/get.dart';
-import 'package:jombang/bindings/detail_persyaratan_binding.dart';
-import 'package:jombang/bindings/detail_riwayat_binding.dart';
-import 'package:jombang/bindings/pendaftaran_binding.dart';
-import 'package:jombang/bindings/riwayat_binding.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/home_cek_data.dart';
-import 'package:jombang/pages/cek_data_kendaraan/hasil_uji/home_hasil_uji.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/detail_riwayat.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/home_riwayat.dart';
-import 'package:jombang/pages/home/home_page.dart';
-import 'package:jombang/pages/informasi/informasi_page.dart';
-import 'package:jombang/pages/login_page.dart';
-import 'package:jombang/pages/pendaftaran/pendaftaran.dart';
-import 'package:jombang/pages/persyaratan/detail_persyaratan_page.dart';
-import 'package:jombang/pages/persyaratan/persyaratan_page.dart';
-import 'package:jombang/pages/profile/profile.dart';
+import 'package:bangkalan/bindings/detail_persyaratan_binding.dart';
+import 'package:bangkalan/bindings/detail_riwayat_binding.dart';
+import 'package:bangkalan/bindings/pendaftaran_binding.dart';
+import 'package:bangkalan/bindings/riwayat_binding.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/home_cek_data.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/hasil_uji/home_hasil_uji.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/detail_riwayat.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/home_riwayat.dart';
+import 'package:bangkalan/pages/home/home_page.dart';
+import 'package:bangkalan/pages/informasi/informasi_page.dart';
+import 'package:bangkalan/pages/login_page.dart';
+import 'package:bangkalan/pages/pendaftaran/pendaftaran.dart';
+import 'package:bangkalan/pages/persyaratan/detail_persyaratan_page.dart';
+import 'package:bangkalan/pages/persyaratan/persyaratan_page.dart';
+import 'package:bangkalan/pages/profile/profile.dart';
 
 class RouterClass {
   static String login = "/login";

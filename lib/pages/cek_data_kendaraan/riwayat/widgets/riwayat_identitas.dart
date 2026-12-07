@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:jombang/models/riwayat_detail_model.dart';
+import 'package:bangkalan/models/riwayat_detail_model.dart';
 
 import 'riwayat_section_card.dart';
 

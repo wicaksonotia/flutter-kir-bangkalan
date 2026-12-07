@@ -1,5 +1,5 @@
 import 'package:get/get.dart';
-import 'package:jombang/controllers/detail_persyaratan_controller.dart';
+import 'package:bangkalan/controllers/detail_persyaratan_controller.dart';
 
 class DetailPersyaratanBinding extends Bindings {
   @override

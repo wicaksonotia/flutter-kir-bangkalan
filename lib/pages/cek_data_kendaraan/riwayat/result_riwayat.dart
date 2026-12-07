@@ -2,9 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/riwayat_kendaraan_controller.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/card_riwayat.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/riwayat_shimmer.dart';
+import 'package:bangkalan/controllers/riwayat_kendaraan_controller.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/card_riwayat.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/riwayat_shimmer.dart';
 
 class ResultRiwayat extends StatelessWidget {
   ResultRiwayat({super.key});

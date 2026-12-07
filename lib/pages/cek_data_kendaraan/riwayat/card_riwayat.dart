@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/riwayat_kendaraan_controller.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/controllers/riwayat_kendaraan_controller.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class CardRiwayat extends StatelessWidget {
   const CardRiwayat({

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:jombang/controllers/berita_controller.dart';
-import 'package:jombang/pages/home/widgets/berita_card.dart';
-import 'package:jombang/pages/home/widgets/berita_loading.dart';
-import 'package:jombang/pages/home/widgets/berita_message.dart';
+import 'package:bangkalan/controllers/berita_controller.dart';
+import 'package:bangkalan/pages/home/widgets/berita_card.dart';
+import 'package:bangkalan/pages/home/widgets/berita_loading.dart';
+import 'package:bangkalan/pages/home/widgets/berita_message.dart';
 
 class Berita extends StatelessWidget {
   const Berita({

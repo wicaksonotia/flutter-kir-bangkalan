@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:mobile_scanner/mobile_scanner.dart';
 import 'package:qr_scanner_overlay/qr_scanner_overlay.dart';
-import 'package:jombang/controllers/detail_kendaraan_controller.dart';
+import 'package:bangkalan/controllers/detail_kendaraan_controller.dart';
 
 class QRScannerPage extends StatefulWidget {
   const QRScannerPage({super.key});

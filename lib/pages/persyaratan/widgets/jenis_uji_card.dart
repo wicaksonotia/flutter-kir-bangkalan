@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 
-import 'package:jombang/models/persyaratan_model.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/models/persyaratan_model.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class JenisUjiCard extends StatelessWidget {
   const JenisUjiCard({

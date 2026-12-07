@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:jombang/models/carousel_model.dart';
-import 'package:jombang/networks/api_request.dart';
+import 'package:bangkalan/models/carousel_model.dart';
+import 'package:bangkalan/networks/api_request.dart';
 
 class CarouselBannerController extends GetxController {
   final carouselItems = <CarouselModel>[].obs;

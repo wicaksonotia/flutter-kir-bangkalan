@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class AppbarHeader extends StatelessWidget implements PreferredSizeWidget {
   const AppbarHeader({

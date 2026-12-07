@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
-import 'package:jombang/pages/cek_data_kendaraan/background_header.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/result_cek_data.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/background_header.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/result_cek_data.dart';
 
 class HomeCekData extends StatelessWidget {
   const HomeCekData({super.key});

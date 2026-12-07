@@ -1,7 +1,7 @@
 import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
-import 'package:jombang/models/berita_model.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/models/berita_model.dart';
+import 'package:bangkalan/utils/colors.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 class BeritaCard extends StatelessWidget {

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/detail_info_card.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/detail_info_row.dart';
-import 'package:jombang/pages/cek_data_kendaraan/text_header.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/detail_info_card.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/detail_info_row.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/text_header.dart';
 
 class DimensiKendaraanSection extends StatelessWidget {
   final String panjang;
@@ -38,6 +38,12 @@ class DimensiKendaraanSection extends StatelessWidget {
         DetailInfoRow(label: 'Panjang', value: panjang),
         DetailInfoRow(label: 'Lebar', value: lebar),
         DetailInfoRow(label: 'Tinggi', value: tinggi),
+        const Gap(12),
+        const TextHeader(nama: 'Dimensi Bak Muatan'),
+        const Gap(10),
+        DetailInfoRow(label: 'Panjang', value: dimPanjang),
+        DetailInfoRow(label: 'Lebar', value: dimLebar),
+        DetailInfoRow(label: 'Tinggi', value: dimTinggi),
         const Gap(12),
         const TextHeader(nama: 'Batas Dimensi Kendaraan'),
         const Gap(10),

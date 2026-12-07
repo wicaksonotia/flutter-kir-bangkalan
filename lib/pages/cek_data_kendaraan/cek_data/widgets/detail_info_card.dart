@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
-import 'package:jombang/pages/cek_data_kendaraan/text_header.dart';
-import 'package:jombang/utils/containers/box_container.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/text_header.dart';
+import 'package:bangkalan/utils/containers/box_container.dart';
 
 class DetailInfoCard extends StatelessWidget {
   final String title;

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/models/riwayat_detail_model.dart';
-import 'package:jombang/models/tidak_lulus_model.dart';
-import 'package:jombang/networks/api_request.dart';
+import 'package:bangkalan/models/riwayat_detail_model.dart';
+import 'package:bangkalan/models/tidak_lulus_model.dart';
+import 'package:bangkalan/networks/api_request.dart';
 
 class DetailRiwayatController extends GetxController {
   final isLoading = false.obs;

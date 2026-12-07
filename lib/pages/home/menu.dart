@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:shimmer/shimmer.dart';
 
-import 'package:jombang/controllers/menu_controller.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/controllers/menu_controller.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class Menu extends StatelessWidget {
   Menu({super.key});

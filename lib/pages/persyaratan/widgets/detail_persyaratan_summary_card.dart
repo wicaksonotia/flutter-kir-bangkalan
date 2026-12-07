@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class DetailPersyaratanSummaryCard extends StatelessWidget {
   const DetailPersyaratanSummaryCard({

@@ -1,7 +1,7 @@
-name: jombang
-description: "Apps for KIR Jombang"
+name: bangkalan
+description: "Apps for KIR Bangkalan"
 publish_to: "none"
-version: 2.2.2+6
+version: 1.0.0+1
 
 environment:
   sdk: ^3.5.3

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:jombang/pages/cek_data_kendaraan/text_left.dart';
-import 'package:jombang/pages/cek_data_kendaraan/text_right.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/text_left.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/text_right.dart';
 
 class DetailInfoRow extends StatelessWidget {
   final String label;

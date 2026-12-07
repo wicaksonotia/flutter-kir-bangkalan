@@ -5,18 +5,18 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "jombang",
+      "name": "bangkalan",
       "request": "launch",
       "type": "dart"
     },
     {
-      "name": "jombang (profile mode)",
+      "name": "bangkalan (profile mode)",
       "request": "launch",
       "type": "dart",
       "flutterMode": "profile"
     },
     {
-      "name": "jombang (release mode)",
+      "name": "bangkalan (release mode)",
       "request": "launch",
       "type": "dart",
       "flutterMode": "release"

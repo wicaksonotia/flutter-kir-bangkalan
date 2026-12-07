@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:jombang/utils/sizes.dart';
+import 'package:bangkalan/utils/sizes.dart';
 
 class BoxContainer extends StatelessWidget {
   const BoxContainer(

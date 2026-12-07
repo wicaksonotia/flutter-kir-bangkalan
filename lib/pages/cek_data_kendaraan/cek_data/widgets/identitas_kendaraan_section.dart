@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/detail_info_card.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/detail_info_row.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/detail_info_card.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/detail_info_row.dart';
 
 class IdentitasKendaraanSection extends StatelessWidget {
   final String noUji;
@@ -12,6 +12,7 @@ class IdentitasKendaraanSection extends StatelessWidget {
   final String tipe;
   final String noChasis;
   final String noMesin;
+  final String matiUji;
 
   const IdentitasKendaraanSection({
     super.key,
@@ -24,6 +25,7 @@ class IdentitasKendaraanSection extends StatelessWidget {
     required this.tipe,
     required this.noChasis,
     required this.noMesin,
+    required this.matiUji,
   });
 
   @override
@@ -40,6 +42,7 @@ class IdentitasKendaraanSection extends StatelessWidget {
         DetailInfoRow(label: 'Tipe', value: tipe),
         DetailInfoRow(label: 'No. Chasis', value: noChasis),
         DetailInfoRow(label: 'No. Mesin', value: noMesin),
+        DetailInfoRow(label: 'Mati Uji', value: matiUji),
       ],
     );
   }

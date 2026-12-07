@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/detail_kendaraan_controller.dart';
-import 'package:jombang/controllers/search_bar_controller.dart';
-import 'package:jombang/models/riwayat_model.dart';
-import 'package:jombang/networks/api_request.dart';
+import 'package:bangkalan/controllers/detail_kendaraan_controller.dart';
+import 'package:bangkalan/controllers/search_bar_controller.dart';
+import 'package:bangkalan/models/riwayat_model.dart';
+import 'package:bangkalan/networks/api_request.dart';
 
 class RiwayatKendaraanController extends GetxController {
   final SearchBarController searchBarController =
@@ -63,19 +63,24 @@ class RiwayatKendaraanController extends GetxController {
         noRangka: noRangka.trim(),
       );
 
-      if (result == null) {
+      if (result == null || result.status != true) {
         responseMessage.value = 'error';
         resultData.clear();
-        _showNotification('Data riwayat kendaraan tidak ditemukan.');
+
+        _showNotification(
+          'Data riwayat kendaraan tidak ditemukan.',
+        );
         return;
       }
 
-      responseMessage.value = result.status ?? 'error';
+      responseMessage.value = 'success';
       resultData.assignAll(result.data ?? []);
       valueSearch = noUji;
 
       if (resultData.isEmpty) {
-        _showNotification('Riwayat uji kendaraan tidak ditemukan.');
+        _showNotification(
+          'Riwayat uji kendaraan tidak ditemukan.',
+        );
       }
     } catch (error) {
       resultData.clear();

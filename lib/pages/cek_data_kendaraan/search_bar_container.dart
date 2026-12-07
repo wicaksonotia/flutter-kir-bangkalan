@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/detail_kendaraan_controller.dart';
-import 'package:jombang/controllers/hasil_uji_controller.dart';
-import 'package:jombang/controllers/riwayat_kendaraan_controller.dart';
-import 'package:jombang/controllers/riwayat_pendaftaran_controller.dart';
-import 'package:jombang/controllers/search_bar_controller.dart';
-import 'package:jombang/utils/colors.dart';
-import 'package:jombang/utils/widgets/text_field_widget.dart';
+import 'package:bangkalan/controllers/detail_kendaraan_controller.dart';
+import 'package:bangkalan/controllers/hasil_uji_controller.dart';
+import 'package:bangkalan/controllers/riwayat_kendaraan_controller.dart';
+import 'package:bangkalan/controllers/riwayat_pendaftaran_controller.dart';
+import 'package:bangkalan/controllers/search_bar_controller.dart';
+import 'package:bangkalan/utils/colors.dart';
+import 'package:bangkalan/utils/widgets/text_field_widget.dart';
 
 class SearchBarContainer extends StatelessWidget {
   final String menu;

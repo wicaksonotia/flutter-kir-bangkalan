@@ -2,12 +2,12 @@ import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/detail_persyaratan_controller.dart';
-import 'package:jombang/pages/persyaratan/widgets/detail_persyaratan_item_card.dart';
-import 'package:jombang/pages/persyaratan/widgets/detail_persyaratan_shimmer.dart';
-import 'package:jombang/pages/persyaratan/widgets/detail_persyaratan_summary_card.dart';
-import 'package:jombang/utils/colors.dart';
-import 'package:jombang/utils/containers/app_bar_header.dart';
+import 'package:bangkalan/controllers/detail_persyaratan_controller.dart';
+import 'package:bangkalan/pages/persyaratan/widgets/detail_persyaratan_item_card.dart';
+import 'package:bangkalan/pages/persyaratan/widgets/detail_persyaratan_shimmer.dart';
+import 'package:bangkalan/pages/persyaratan/widgets/detail_persyaratan_summary_card.dart';
+import 'package:bangkalan/utils/colors.dart';
+import 'package:bangkalan/utils/containers/app_bar_header.dart';
 
 class DetailPersyaratanPage extends StatefulWidget {
   const DetailPersyaratanPage({super.key});

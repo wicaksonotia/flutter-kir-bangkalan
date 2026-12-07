@@ -1,18 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/berita_controller.dart';
-import 'package:jombang/controllers/carousel_controller.dart';
-import 'package:jombang/controllers/login_controller.dart';
-import 'package:jombang/controllers/uji_hari_ini_controller.dart';
-import 'package:jombang/pages/home/berita.dart';
-import 'package:jombang/pages/home/uji_hari_ini.dart';
-import 'package:jombang/pages/home/menu.dart';
-import 'package:jombang/pages/home/carousel.dart';
-import 'package:jombang/pages/home/widgets/home_header.dart';
-import 'package:jombang/pages/home/widgets/home_menu_section.dart';
-import 'package:jombang/pages/home/widgets/home_section_header.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/controllers/berita_controller.dart';
+import 'package:bangkalan/controllers/carousel_controller.dart';
+import 'package:bangkalan/controllers/login_controller.dart';
+import 'package:bangkalan/controllers/uji_hari_ini_controller.dart';
+import 'package:bangkalan/pages/home/berita.dart';
+import 'package:bangkalan/pages/home/uji_hari_ini.dart';
+import 'package:bangkalan/pages/home/menu.dart';
+import 'package:bangkalan/pages/home/carousel.dart';
+import 'package:bangkalan/pages/home/widgets/home_header.dart';
+import 'package:bangkalan/pages/home/widgets/home_menu_section.dart';
+import 'package:bangkalan/pages/home/widgets/home_section_header.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class HomePage extends StatefulWidget {
   const HomePage({super.key});

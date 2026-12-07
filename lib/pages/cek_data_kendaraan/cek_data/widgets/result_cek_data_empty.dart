@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class ResultCekDataEmpty extends StatelessWidget {
   const ResultCekDataEmpty({super.key});

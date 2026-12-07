@@ -3,8 +3,8 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 
-import 'package:jombang/utils/colors.dart';
-import 'package:jombang/utils/containers/app_bar_header.dart';
+import 'package:bangkalan/utils/colors.dart';
+import 'package:bangkalan/utils/containers/app_bar_header.dart';
 
 class InformasiDetailPage extends StatelessWidget {
   const InformasiDetailPage({

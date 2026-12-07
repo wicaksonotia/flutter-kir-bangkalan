@@ -2,15 +2,15 @@ import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/detail_riwayat_controller.dart';
-import 'package:jombang/models/riwayat_detail_model.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/widgets/riwayat_foto_kendaraan.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/widgets/riwayat_hasil_uji.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/widgets/riwayat_header.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/widgets/riwayat_identitas.dart';
-import 'package:jombang/pages/cek_data_kendaraan/riwayat/widgets/detail_riwayat_shimmer.dart';
-import 'package:jombang/utils/colors.dart';
-import 'package:jombang/utils/containers/app_bar_header.dart';
+import 'package:bangkalan/controllers/detail_riwayat_controller.dart';
+import 'package:bangkalan/models/riwayat_detail_model.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/widgets/riwayat_foto_kendaraan.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/widgets/riwayat_hasil_uji.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/widgets/riwayat_header.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/widgets/riwayat_identitas.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/riwayat/widgets/detail_riwayat_shimmer.dart';
+import 'package:bangkalan/utils/colors.dart';
+import 'package:bangkalan/utils/containers/app_bar_header.dart';
 
 class DetailRiwayat extends GetView<DetailRiwayatController> {
   const DetailRiwayat({super.key});

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:jombang/controllers/carousel_controller.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/controllers/carousel_controller.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class CarouselIndicator extends StatelessWidget {
   const CarouselIndicator({

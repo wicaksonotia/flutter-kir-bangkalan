@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class HomeHeader extends StatelessWidget {
   const HomeHeader({super.key});
@@ -48,7 +48,7 @@ class HomeHeader extends StatelessWidget {
                     borderRadius: BorderRadius.circular(12),
                   ),
                   child: Image.asset(
-                    'assets/images/logo_dishub_jombang.png',
+                    'assets/images/logo_dishub.png',
                     fit: BoxFit.contain,
                     errorBuilder: (context, error, stackTrace) {
                       return const Icon(
@@ -76,7 +76,7 @@ class HomeHeader extends StatelessWidget {
                       ),
                       SizedBox(height: 4),
                       Text(
-                        'Dishub Kabupaten Jombang',
+                        'Dishub Kabupaten Bangkalan',
                         style: TextStyle(
                           color: Colors.white70,
                           fontSize: 12,

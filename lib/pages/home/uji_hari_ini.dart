@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/uji_hari_ini_controller.dart';
-import 'package:jombang/pages/home/widgets/uji_hari_ini_shimmer.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/controllers/uji_hari_ini_controller.dart';
+import 'package:bangkalan/pages/home/widgets/uji_hari_ini_shimmer.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class UjiHariIni extends StatelessWidget {
   const UjiHariIni({

@@ -2,12 +2,12 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
-import 'package:jombang/controllers/hasil_uji_controller.dart';
-import 'package:jombang/pages/cek_data_kendaraan/text_header.dart';
-import 'package:jombang/pages/cek_data_kendaraan/text_left.dart';
-import 'package:jombang/pages/cek_data_kendaraan/text_right.dart';
-import 'package:jombang/utils/containers/box_container.dart';
-import 'package:jombang/utils/sizes.dart';
+import 'package:bangkalan/controllers/hasil_uji_controller.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/text_header.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/text_left.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/text_right.dart';
+import 'package:bangkalan/utils/containers/box_container.dart';
+import 'package:bangkalan/utils/sizes.dart';
 
 class ResultHasilUji extends StatelessWidget {
   const ResultHasilUji({super.key});

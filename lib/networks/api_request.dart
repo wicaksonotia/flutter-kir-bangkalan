@@ -1,19 +1,19 @@
 import 'dart:async';
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
-import 'package:jombang/models/berita_model.dart';
-import 'package:jombang/models/carousel_model.dart';
-import 'package:jombang/models/hasil_uji_model.dart';
-import 'package:jombang/models/persyaratan_model.dart';
-import 'package:jombang/models/kendaraan_model.dart';
-import 'package:jombang/models/menu_model.dart';
-import 'package:jombang/models/pendaftaran_model.dart';
-import 'package:jombang/models/persyaratan_detail_model.dart';
-import 'package:jombang/models/riwayat_detail_model.dart';
-import 'package:jombang/models/riwayat_model.dart';
-import 'package:jombang/models/tidak_lulus_model.dart';
-import 'package:jombang/models/uji_hari_ini_model.dart';
-import 'package:jombang/networks/api_endpoints.dart';
+import 'package:bangkalan/models/berita_model.dart';
+import 'package:bangkalan/models/carousel_model.dart';
+import 'package:bangkalan/models/hasil_uji_model.dart';
+import 'package:bangkalan/models/persyaratan_model.dart';
+import 'package:bangkalan/models/kendaraan_model.dart';
+import 'package:bangkalan/models/menu_model.dart';
+import 'package:bangkalan/models/pendaftaran_model.dart';
+import 'package:bangkalan/models/persyaratan_detail_model.dart';
+import 'package:bangkalan/models/riwayat_detail_model.dart';
+import 'package:bangkalan/models/riwayat_model.dart';
+import 'package:bangkalan/models/tidak_lulus_model.dart';
+import 'package:bangkalan/models/uji_hari_ini_model.dart';
+import 'package:bangkalan/networks/api_endpoints.dart';
 
 class RemoteDataSource {
   static Future<bool> login(FormData data) async {

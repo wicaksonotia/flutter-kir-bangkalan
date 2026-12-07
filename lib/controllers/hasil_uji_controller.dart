@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:jombang/controllers/search_bar_controller.dart';
-import 'package:jombang/models/hasil_uji_model.dart';
-import 'package:jombang/models/tidak_lulus_model.dart';
-import 'package:jombang/networks/api_request.dart';
+import 'package:bangkalan/controllers/search_bar_controller.dart';
+import 'package:bangkalan/models/hasil_uji_model.dart';
+import 'package:bangkalan/models/tidak_lulus_model.dart';
+import 'package:bangkalan/networks/api_request.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class HasilUjiController extends GetxController {

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:jombang/utils/colors.dart';
-import 'package:jombang/utils/sizes.dart';
+import 'package:bangkalan/utils/colors.dart';
+import 'package:bangkalan/utils/sizes.dart';
 
 class SeeAllContainer extends StatelessWidget {
   const SeeAllContainer(

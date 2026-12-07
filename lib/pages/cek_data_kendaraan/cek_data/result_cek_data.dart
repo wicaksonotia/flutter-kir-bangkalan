@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/detail_kendaraan_controller.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/dimensi_kendaraan_section.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/identitas_kendaraan_section.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/result_cek_data_empty.dart';
-import 'package:jombang/pages/cek_data_kendaraan/cek_data/widgets/result_cek_data_shimmer.dart';
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/controllers/detail_kendaraan_controller.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/dimensi_kendaraan_section.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/identitas_kendaraan_section.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/result_cek_data_empty.dart';
+import 'package:bangkalan/pages/cek_data_kendaraan/cek_data/widgets/result_cek_data_shimmer.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class ResultCekData extends StatelessWidget {
   const ResultCekData({super.key});
@@ -66,6 +66,7 @@ class ResultCekData extends StatelessWidget {
               tipe: data.tipe ?? '-',
               noChasis: data.noChasis ?? '-',
               noMesin: data.noMesin ?? '-',
+              matiUji: data.matiUji ?? '-',
             ),
             const SizedBox(height: 14),
             DimensiKendaraanSection(

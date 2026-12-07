@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:jombang/models/menu_model.dart';
-import 'package:jombang/networks/api_request.dart';
+import 'package:bangkalan/models/menu_model.dart';
+import 'package:bangkalan/networks/api_request.dart';
 
 class HomeMenuController extends GetxController {
   final menuItem = <MenuModel>[].obs;

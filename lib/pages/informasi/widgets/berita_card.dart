@@ -5,10 +5,10 @@ import 'package:dio/dio.dart';
 import 'package:flutter/material.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
-import 'package:jombang/pages/informasi/informasi_detail_page.dart';
+import 'package:bangkalan/pages/informasi/informasi_detail_page.dart';
 import 'package:url_launcher/url_launcher.dart';
 
-import 'package:jombang/utils/colors.dart';
+import 'package:bangkalan/utils/colors.dart';
 
 class BeritaCard extends StatelessWidget {
   const BeritaCard({

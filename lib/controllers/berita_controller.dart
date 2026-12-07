@@ -1,7 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:get/get.dart';
-import 'package:jombang/models/berita_model.dart';
-import 'package:jombang/networks/api_request.dart';
+import 'package:bangkalan/models/berita_model.dart';
+import 'package:bangkalan/networks/api_request.dart';
 
 class BeritaController extends GetxController {
   final resultData = <BeritaModel>[].obs;

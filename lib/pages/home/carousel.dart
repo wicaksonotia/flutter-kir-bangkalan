@@ -1,10 +1,10 @@
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
-import 'package:jombang/controllers/carousel_controller.dart';
-import 'package:jombang/pages/home/widgets/carousel_image.dart';
-import 'package:jombang/pages/home/widgets/carousel_indicator.dart';
-import 'package:jombang/pages/home/widgets/carousel_loading.dart';
+import 'package:bangkalan/controllers/carousel_controller.dart';
+import 'package:bangkalan/pages/home/widgets/carousel_image.dart';
+import 'package:bangkalan/pages/home/widgets/carousel_indicator.dart';
+import 'package:bangkalan/pages/home/widgets/carousel_loading.dart';
 
 class CarouselContainer extends StatelessWidget {
   const CarouselContainer({

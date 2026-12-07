@@ -3,12 +3,12 @@ import 'package:flutter_staggered_animations/flutter_staggered_animations.dart';
 import 'package:gap/gap.dart';
 import 'package:get/get.dart';
 
-import 'package:jombang/controllers/berita_controller.dart';
-import 'package:jombang/pages/informasi/widgets/berita_card.dart';
-import 'package:jombang/pages/informasi/widgets/berita_shimmer.dart';
-import 'package:jombang/pages/persyaratan/background_header.dart';
-import 'package:jombang/utils/colors.dart';
-import 'package:jombang/utils/containers/app_bar_header.dart';
+import 'package:bangkalan/controllers/berita_controller.dart';
+import 'package:bangkalan/pages/informasi/widgets/berita_card.dart';
+import 'package:bangkalan/pages/informasi/widgets/berita_shimmer.dart';
+import 'package:bangkalan/pages/persyaratan/background_header.dart';
+import 'package:bangkalan/utils/colors.dart';
+import 'package:bangkalan/utils/containers/app_bar_header.dart';
 
 class InformasiPage extends StatefulWidget {
   const InformasiPage({super.key});
