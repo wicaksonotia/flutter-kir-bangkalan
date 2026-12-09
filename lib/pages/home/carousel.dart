@@ -48,7 +48,7 @@ class CarouselContainer extends StatelessWidget {
               return Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 4),
                 child: CarouselImage(
-                  imageBytes: items[index].gambar,
+                  imageUrl: items[index].gambar,
                 ),
               );
             },

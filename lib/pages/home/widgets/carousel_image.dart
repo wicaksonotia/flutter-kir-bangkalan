@@ -1,33 +1,37 @@
-import 'dart:typed_data';
-
 import 'package:flutter/material.dart';
 import 'package:bangkalan/utils/colors.dart';
 
 class CarouselImage extends StatelessWidget {
   const CarouselImage({
     super.key,
-    required this.imageBytes,
+    required this.imageUrl,
   });
 
-  final Uint8List? imageBytes;
+  final String? imageUrl;
 
   @override
   Widget build(BuildContext context) {
+    final hasImage = imageUrl != null && imageUrl!.trim().isNotEmpty;
+
     return ClipRRect(
       borderRadius: BorderRadius.circular(18),
       child: SizedBox(
-        width: double.infinity,
-        height: 180,
-        child: imageBytes == null || imageBytes!.isEmpty
-            ? _placeholder()
-            : Image.memory(
-                imageBytes!,
-                fit: BoxFit.cover,
-                width: double.infinity,
-                height: 180,
-                errorBuilder: (_, __, ___) => _placeholder(),
-              ),
-      ),
+          width: double.infinity,
+          height: 180,
+          child: !hasImage
+              ? _placeholder()
+              : Image.network(
+                  imageUrl!,
+                  fit: BoxFit.cover,
+                  width: double.infinity,
+                  height: 180,
+                  errorBuilder: (context, error, stackTrace) {
+                    debugPrint('SLIDER IMAGE URL: $imageUrl');
+                    debugPrint('SLIDER IMAGE ERROR: $error');
+
+                    return _placeholder();
+                  },
+                )),
     );
   }
 
