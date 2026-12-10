@@ -72,10 +72,6 @@ class DataDetailKendaraan {
   String? kelasJalan;
   String? konfsumbu;
   String? kondisi;
-  String? imgDepan;
-  String? imgBelakang;
-  String? imgKanan;
-  String? imgKiri;
 
   DataDetailKendaraan({
     this.noUji,
@@ -110,10 +106,6 @@ class DataDetailKendaraan {
     this.kelasJalan,
     this.konfsumbu,
     this.kondisi,
-    this.imgDepan,
-    this.imgBelakang,
-    this.imgKanan,
-    this.imgKiri,
   });
 
   DataDetailKendaraan.fromJson(Map<String, dynamic> json) {
@@ -149,10 +141,6 @@ class DataDetailKendaraan {
     kelasJalan = json['kelasjalan']?.toString();
     konfsumbu = json['konfsumbu']?.toString();
     kondisi = json['kondisi']?.toString();
-    imgDepan = json['img_depan']?.toString();
-    imgBelakang = json['img_belakang']?.toString();
-    imgKanan = json['img_kanan']?.toString();
-    imgKiri = json['img_kiri']?.toString();
   }
 
   Map<String, dynamic> toJson() {
@@ -189,10 +177,6 @@ class DataDetailKendaraan {
       'kelasjalan': kelasJalan,
       'konfsumbu': konfsumbu,
       'kondisi': kondisi,
-      'img_depan': imgDepan,
-      'img_belakang': imgBelakang,
-      'img_kanan': imgKanan,
-      'img_kiri': imgKiri,
     };
   }
 }
